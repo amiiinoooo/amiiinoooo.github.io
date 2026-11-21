@@ -276,7 +276,7 @@ page("accomplishments.html", "Accomplishments", acc,
      page_head("Accomplishments", "Extracurricular activities, certificates, rewards and competitions."))
 
 # ======================================================================  ACADEMIC JOURNEY
-CARDS = {'smarthouse.jpg': 'https://repository-images.githubusercontent.com/1461697195/69c3c946-08f9-4628-987f-34917e8310fa', 'wifi-mapper.jpg': 'https://repository-images.githubusercontent.com/1461694837/6f955a87-7ba6-4346-9b0f-979de7cdd3ee', 'ml-segments.jpg': 'https://repository-images.githubusercontent.com/1461696590/fb4a655c-c0bc-4e9c-802d-3145f2df3a6b', 'ecosort.jpg': 'https://repository-images.githubusercontent.com/1461693039/f0fd98db-6065-4368-a2ac-ee5e29505416', 'plugjuice.jpg': 'https://repository-images.githubusercontent.com/1461696204/773da8f6-6223-4cec-a193-1d00cd8d9ab2'}
+CARDS = {}
 
 
 def shot(img, alt):
@@ -294,7 +294,7 @@ def project(img, title, meta, desc, tg, lnks, refl=None):
 R = lambda r: f"{GH}/{r}"
 B = lambda r, p: f"{GH}/{r}/blob/main/{p}"
 projects = "".join([
-    project("smarthouse.jpg", "SmartHouse: a voice-controlled home on STM32", '<span class="code">ECE355</span>, embedded systems, fall 2025, team of 5',
+    project("smarthouse-v2.jpg", "SmartHouse: a voice-controlled home on STM32", '<span class="code">ECE355</span>, embedded systems, fall 2025, team of 5',
         "A mobile app sends voice commands to an n8n workflow running a local LLM (Ollama), which turns them into HTTP commands for an STM32 board. The STM32, programmed in C with an ESP8266 web server, controls the door, window, light and fan.",
         ["C", "STM32", "ESP8266", "n8n", "Ollama"], [("Code", R("smart-house-stm32")), ("Slides", B("smart-house-stm32", "docs/slides.pdf")), ("Report", B("smart-house-stm32", "docs/final-report.pdf"))],
         "connecting an AI layer to real hardware means designing a strict, simple command format, because the LLM is flexible and the microcontroller is not."),
@@ -302,21 +302,21 @@ projects = "".join([
         "Real-time rock-paper-scissors built on raw sockets. One Python game server handles accounts, rooms and scores over TCP and heartbeats, chat and countdown over UDP, for both a Tkinter desktop client and a Flask web client published over HTTPS.",
         ["Python", "TCP/UDP", "Flask", "Tkinter", "PBKDF2"], [("Code", R("RPS_arena")), ("Slides", B("RPS_arena", "docs/RPS.pdf")), ("Design document", B("RPS_arena", "docs/communication-design.pdf"))],
         "you choose TCP or UDP per message type: reliability for game state, speed for heartbeats."),
-    project("wifi-mapper.jpg", "Wi-Fi Signal Mapper: an ESP32 on a custom PCB", '<span class="code">ISS396</span>, junior project, spring 2026',
+    project("wifi-mapper-v2.jpg", "Wi-Fi Signal Mapper: an ESP32 on a custom PCB", '<span class="code">ISS396</span>, junior project, spring 2026',
         "A handheld ESP32 device on a PCB I designed in Altium, in a 3D-printed enclosure. It measures Wi-Fi strength around a building and a Flask back-end with a Tkinter interface turns the readings into a heatmap.",
         ["ESP32", "Altium", "3D printing", "Flask"], [("Code", R("wifi-signal-mapper")), ("Slides", B("wifi-signal-mapper", "docs/presentation.pdf")), ("Report", B("wifi-signal-mapper", "docs/final-report.pdf"))],
         "a PCB forces you to commit early. Every mistake costs a re-order, so design reviews matter."),
-    project("ml-segments.jpg", "Customer segmentation and demand prediction", '<span class="code">CS280</span>, artificial intelligence, spring 2026',
+    project("ml-segments-v2.jpg", "Customer segmentation and demand prediction", '<span class="code">CS280</span>, artificial intelligence, spring 2026',
         "On the Online Retail II dataset, I built RFM features and used K-Means to split customers into VIP, Loyal, At-Risk and Lost segments, then compared Logistic Regression, KNN and Random Forest to predict demand.",
         ["Python", "scikit-learn", "pandas", "K-Means"], [("Code", R("customer-segmentation-demand-prediction")), ("Report", B("customer-segmentation-demand-prediction", "docs/report.pdf"))],
         "most of the work in ML is cleaning and shaping the data; the model choice comes last."),
-    project("ecosort.jpg", "EcoSort: a smart waste-sorting bin", '<span class="code">ISS296</span>, sophomore project, spring 2025',
+    project("ecosort-v2.jpg", "EcoSort: a smart waste-sorting bin", '<span class="code">ISS296</span>, sophomore project, spring 2025',
         "A bin that detects the type of waste with sensors and uses servo flaps to sort it into the right compartment, with a Flask dashboard showing the fill level of each bin. Designed in SolidWorks.",
         ["Raspberry Pi", "Python", "Flask", "MySQL", "SolidWorks"], [("Code", R("ecosort")), ("Slides", B("ecosort", "docs/EcoSort.pdf")), ("Report", B("ecosort", "docs/final-report.pdf"))]),
-    project("plugjuice.jpg", "PlugJuice: a smart plug", '<span class="code">ISS196</span>, freshman project, spring 2024',
+    project("plugjuice-v2.jpg", "PlugJuice: a smart plug", '<span class="code">ISS196</span>, freshman project, spring 2024',
         "An IoT smart plug that tracks energy consumption in real time, protects against voltage spikes and can be switched remotely, with a consumption dashboard. Enclosure designed in SolidWorks.",
         ["IoT", "JavaScript", "Python", "SolidWorks"], [("Code", R("smart-plug")), ("Slides", f"{GH}/smart-plug/blob/main/docs/PLUG%20JUICE.pdf")]),
-    project("carnet-card.jpg", "Carnet: a car-management app concept", '<span class="code">ISS197</span>, startup engineering, fall 2025',
+    project("carnet-v2.jpg", "Carnet: a car-management app concept", '<span class="code">ISS197</span>, startup engineering, fall 2025',
         "A startup concept for a car-management app: market study, business-opportunity screening, feasibility and a final pitch.",
         ["Design thinking", "Market study", "Pitch"], [("Project", R("carnet")), ("Pitch deck", B("carnet", "docs/pitch-deck.pdf"))]),
 ])
