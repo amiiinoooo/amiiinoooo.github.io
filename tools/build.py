@@ -13,7 +13,7 @@ MENU = [
     ("CV", "cv.html", [("CV", "#cv"), ("Video résumé", "#video-resume")]),
     ("Accomplishments", "accomplishments.html", [("Extracurricular activities", "#extracurricular"),
         ("Professional certificates", "#certificates"), ("Rewards", "#rewards"), ("Competitions", "#competitions")]),
-    ("Academic Journey", "academic.html", [("Internships", "#internships"), ("Projects", "#projects"),
+    ("Academic journey", "academic.html", [("Internships", "#internships"), ("Projects", "#projects"),
         ("Interesting courses", "#courses"), ("Company visits", "#company-visits")]),
 ]
 
@@ -138,12 +138,12 @@ about = f"""
   <div>
    <p>I'm studying for an <b>Engineering Degree in Computer Systems Engineering</b> at <b>MedTech (South Mediterranean University)</b> in Tunis (2023 to 2028). I like building things where hardware and software meet: microcontrollers that talk to web servers, devices on PCBs I designed myself, and the network code that connects them.</p>
    <p>At 15 I built a Mario-style 2D game and took <b>3rd place at a GoMyCode hackathon</b>. At 18 I ran my own small online business, <b>MetaShop</b>. At MedTech I've built a voice-controlled smart house on STM32, a multiplayer game over raw TCP/UDP sockets and an ESP32 Wi-Fi mapper on a custom PCB, and I spent a summer as a <b>cybersecurity intern at Network Associates</b>, securing a real desktop application.</p>
-   <p><b>Where I'm heading:</b> I want to work on embedded and connected systems that are secure by design, from firmware up to the cloud. Outside engineering I edit videos: I co-founded <b>Rakcha Koora</b>, a football quiz channel, and was its lead video editor.</p>
+   <p><b>Where I'm heading:</b> I want to work on embedded and connected systems that are secure by design, from firmware up to the cloud. Outside engineering I edit videos: I co-founded <b>Rakcha Koora</b>, a football quiz channel, and was its lead video editor. I speak Arabic, English and French, and some German.</p>
    <div class="facts">
     <div><b>9</b><span>projects on GitHub</span></div>
     <div><b>15</b><span>certificates</span></div>
     <div><b>1</b><span>internship</span></div>
-    <div><b>4</b><span>languages: Arabic, English, French, German (basic)</span></div>
+    <div><b>4</b><span>languages</span></div>
    </div>
   </div>
  </div>
@@ -276,7 +276,7 @@ page("accomplishments.html", "Accomplishments", acc,
      page_head("Accomplishments", "Extracurricular activities, certificates, rewards and competitions."))
 
 # ======================================================================  ACADEMIC JOURNEY
-CARDS = {'smarthouse.jpg': 'https://repository-images.githubusercontent.com/1461697195/69c3c946-08f9-4628-987f-34917e8310fa', 'rps-arena.jpg': 'https://repository-images.githubusercontent.com/1444759593/e1ce9cdd-9b7b-48c5-8d4e-eae54e940e62', 'wifi-mapper.jpg': 'https://repository-images.githubusercontent.com/1461694837/6f955a87-7ba6-4346-9b0f-979de7cdd3ee', 'ml-segments.jpg': 'https://repository-images.githubusercontent.com/1461696590/fb4a655c-c0bc-4e9c-802d-3145f2df3a6b', 'ecosort.jpg': 'https://repository-images.githubusercontent.com/1461693039/f0fd98db-6065-4368-a2ac-ee5e29505416', 'plugjuice.jpg': 'https://repository-images.githubusercontent.com/1461696204/773da8f6-6223-4cec-a193-1d00cd8d9ab2'}
+CARDS = {'smarthouse.jpg': 'https://repository-images.githubusercontent.com/1461697195/69c3c946-08f9-4628-987f-34917e8310fa', 'wifi-mapper.jpg': 'https://repository-images.githubusercontent.com/1461694837/6f955a87-7ba6-4346-9b0f-979de7cdd3ee', 'ml-segments.jpg': 'https://repository-images.githubusercontent.com/1461696590/fb4a655c-c0bc-4e9c-802d-3145f2df3a6b', 'ecosort.jpg': 'https://repository-images.githubusercontent.com/1461693039/f0fd98db-6065-4368-a2ac-ee5e29505416', 'plugjuice.jpg': 'https://repository-images.githubusercontent.com/1461696204/773da8f6-6223-4cec-a193-1d00cd8d9ab2'}
 
 
 def shot(img, alt):
@@ -298,7 +298,7 @@ projects = "".join([
         "A mobile app sends voice commands to an n8n workflow running a local LLM (Ollama), which turns them into HTTP commands for an STM32 board. The STM32, programmed in C with an ESP8266 web server, controls the door, window, light and fan.",
         ["C", "STM32", "ESP8266", "n8n", "Ollama"], [("Code", R("smart-house-stm32")), ("Slides", B("smart-house-stm32", "docs/slides.pdf")), ("Report", B("smart-house-stm32", "docs/final-report.pdf"))],
         "connecting an AI layer to real hardware means designing a strict, simple command format, because the LLM is flexible and the microcontroller is not."),
-    project("rps-arena.jpg", "RPS Arena: a multiplayer game over TCP/UDP", '<span class="code">CS411</span>, computer networks, fall 2026',
+    project("rps-arena-v2.jpg", "RPS Arena: a multiplayer game over TCP/UDP", '<span class="code">CS411</span>, computer networks, fall 2026',
         "Real-time rock-paper-scissors built on raw sockets. One Python game server handles accounts, rooms and scores over TCP and heartbeats, chat and countdown over UDP, for both a Tkinter desktop client and a Flask web client published over HTTPS.",
         ["Python", "TCP/UDP", "Flask", "Tkinter", "PBKDF2"], [("Code", R("RPS_arena")), ("Slides", B("RPS_arena", "docs/RPS.pdf")), ("Design document", B("RPS_arena", "docs/communication-design.pdf"))],
         "you choose TCP or UDP per message type: reliability for game state, speed for heartbeats."),
@@ -325,8 +325,8 @@ academic = f"""
 <section id="internships">
  <h2>Internships</h2>
  <div class="intern">
-  <div class="shot"><img src="https://repository-images.githubusercontent.com/995468095/0ce3ddfd-20d1-4fab-a3d3-5a492ae24a88" alt="Secure Hotel App project card" onerror="this.onerror=null;this.src='{A}/img/hotel-app.jpg'"></div>
-  <h3>Cybersecurity Internship at Network Associates (NA)</h3>
+  <div class="shot"><img src="{A}/img/hotel-app-v2.jpg" alt="Secure Hotel App project card"></div>
+  <h3>Cybersecurity internship at Network Associates (NA)</h3>
   <p class="meta">May to July 2025, Lac 1, Tunis, hybrid</p>
   <p>I secured a hotel management desktop application built with JavaFX and MySQL:</p>
   <ul class="points">
@@ -375,7 +375,7 @@ academic = f"""
  </div>
 </section>
 """
-page("academic.html", "Academic Journey", academic,
+page("academic.html", "Academic journey", academic,
      page_head("Academic journey", "My internship, projects, favourite courses and company visits at MedTech."))
 
 print("built")
