@@ -10,7 +10,7 @@ EMAIL = "amine.bennasrallah@gmail.com"
 
 MENU = [
     ("About", "index.html", [("Biography", "#biography"), ("LinkedIn", "#linkedin"), ("Email", "#email")]),
-    ("CV", "cv.html", [("CV", "#cv"), ("Video résumé", "#video-resume")]),
+    ("CV", "cv.html", [("CV", "#cv")]),
     ("Accomplishments", "accomplishments.html", [("Extracurricular activities", "#extracurricular"),
         ("Professional certificates", "#certificates"), ("Rewards", "#rewards"), ("Competitions", "#competitions")]),
     ("Academic journey", "academic.html", [("Internships", "#internships"), ("Projects", "#projects"),
@@ -165,7 +165,7 @@ about = f"""
   <a class="row" href="academic.html#projects"><span class="k">Projects</span><span class="v">Embedded systems, networking, machine learning and IoT, with slides, reports and code.</span></a>
   <a class="row" href="academic.html#internships"><span class="k">Internship</span><span class="v">Cybersecurity internship at Network Associates, summer 2025.</span></a>
   <a class="row" href="accomplishments.html"><span class="k">Accomplishments</span><span class="v">Certificates, a hackathon podium, a business and a YouTube channel.</span></a>
-  <a class="row" href="cv.html"><span class="k">CV</span><span class="v">My one-page CV and video résumé.</span></a>
+  <a class="row" href="cv.html"><span class="k">CV</span><span class="v">My one-page CV.</span></a>
  </div>
 </section>
 """
@@ -178,12 +178,6 @@ cv = f"""
  <p class="intro">My current one-page CV.</p>
  <a class="btn" href="{A}/docs/Amine-Ben-Nasrallah-CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
  <iframe class="pdf" src="{A}/docs/Amine-Ben-Nasrallah-CV.pdf#view=FitH" title="CV of Amine Ben Nasrallah"></iframe>
-</section>
-
-<section id="video-resume">
- <h2>Video résumé</h2>
- <p class="intro">A short video introducing myself, my projects and what I'm looking for.</p>
- <div class="empty"><div><h3>Video coming soon</h3><p>It will be published here shortly.</p></div></div>
 </section>
 """
 page("cv.html", "CV", cv, page_head("CV", "Education, experience, projects and skills on one page."))
