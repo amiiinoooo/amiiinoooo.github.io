@@ -174,7 +174,7 @@ page("index.html", "About", about)
 # ======================================================================  CV
 cv = f"""
 <section id="cv">
- <h2>Curriculum vitae</h2>
+ <h2 style="margin-bottom:24px">Curriculum vitae</h2>
  <a class="btn" href="{A}/docs/Amine-Ben-Nasrallah-CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
  <iframe class="pdf" src="{A}/docs/Amine-Ben-Nasrallah-CV.pdf#view=FitH" title="CV of Amine Ben Nasrallah"></iframe>
 </section>
