@@ -165,7 +165,7 @@ about = f"""
   <a class="row" href="academic.html#projects"><span class="k">Projects</span><span class="v">Embedded systems, networking, machine learning and IoT, with slides, reports and code.</span></a>
   <a class="row" href="academic.html#internships"><span class="k">Internship</span><span class="v">Cybersecurity internship at Network Associates, summer 2025.</span></a>
   <a class="row" href="accomplishments.html"><span class="k">Accomplishments</span><span class="v">Certificates, a hackathon podium, a business and a YouTube channel.</span></a>
-  <a class="row" href="cv.html"><span class="k">CV</span><span class="v">My one-page CV.</span></a>
+  <a class="row" href="cv.html"><span class="k">CV</span><span class="v">My CV.</span></a>
  </div>
 </section>
 """
@@ -180,7 +180,7 @@ cv = f"""
  <iframe class="pdf" src="{A}/docs/Amine-Ben-Nasrallah-CV.pdf#view=FitH" title="CV of Amine Ben Nasrallah"></iframe>
 </section>
 """
-page("cv.html", "CV", cv, page_head("CV", "Education, experience, projects and skills on one page."))
+page("cv.html", "CV", cv, page_head("CV", "Education, experience, projects and skills."))
 
 # ======================================================================  ACCOMPLISHMENTS
 certs = [
